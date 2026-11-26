@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: "Bebas Neue", sans-serif
+}
+
+body{
+     background-color: rgb(189, 211, 193);
+}
+header{
+    background-color: white;
+    box-shadow: 2px 2px 2px white; 
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+}
+
+header a{
+    color:white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 25px;
+}
+
+header a:hover{
+   color: rgb(84, 153, 88);
+}
+main {
+    background-color: #f2efe5;
+    padding: 50px 20px;
+}
+
+.card {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.card-titulo h1 {
+    color: #355b3c;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.card-titulo p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.card-img img {
+    width: 90px;
+    margin: 20px;
+}
+
+.card-inf {
+    background-color: #ced3c9;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.card-inf h2 {
+    color: #355b3c;
+    margin-top: 20px;
+    font-size: 21px;
+}
+
+.card-inf p {
+    color: #555;
+    font-size: 17px;
+}
+
+.agradecimiento {
+    margin-top: 30px;
+    padding: 20px;
+    color: #355b3c;
+}
+
+.agradecimiento h2 {
+    font-size: 25px;
+}
+
+.agradecimiento p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+@media(max-width: 768px){}
+     header{
+        background-color: #183D2B;
+} 

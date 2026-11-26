@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yerba y Patria | Tienda matera</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" type="image/x-icon" href="mate.avif">
+</head>
+
+<body>
+
+    <header>
+        <h1>Yerba y Patria | Tienda matera</h1>
+
+        <nav>
+            <a href="index.html">YERBAS</a>
+            <a href="mates.html">MATES</a>
+            <a href="contacto.html">CONTACTO</a>
+        </nav>
+
+       <div id="cart-icon">
+            🛒 Mi Carrito <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="presentacion">
+            <h2>¡Bienvenidos a Yerba y Patria!</h2>
+            <p>
+                Somos un emprendimiento dedicado a ofrecer
+                productos materos para que disfrutes de cada
+                momento acompañado de un buen mate.
+            </p>
+            <p>
+                Encontrá variedad de yerbas, mates y accesorios
+                para compartir la tradición que nos une.
+            </p>
+        </section>
+
+        <h2 class="titulo-seccion">Nuestras yerbas 🧉</h2>
+
+        <div class="grupo">
+
+            <div class="card">
+                <div class="card-titulo">
+                    <h1>Canarias</h1>
+                </div>
+                <div class="card-img">
+                    <img src="cnarias.2.0.jpg" alt="Yerba Canarias">
+                </div>
+                <div class="card-inf">
+                    <p class="precio">$10.000</p>
+                    <button class="add-to-cart" data-id="1" data-name="Yerba canarias" data-price="10000">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-titulo">
+                    <h1>Rei Verde</h1>
+                </div>
+                <div class="card-img">
+                    <img src="Yerba-Rei-Verde-Premium-X-500-Gr-Yerba-Premium-X-500-Gr-Rei-Verde-1-1037941.webp" alt="Yerba Rei Verde">
+                </div>
+                <div class="card-inf">
+                  <p class="precio">$7.000</p>
+                    <button class="add-to-cart" data-id="2" data-name="Yerba rei Verde" data-price="7000">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-titulo">
+                    <h1>Baldo</h1>
+                </div>
+                <div class="card-img">
+                    <img src="baldo.webp" alt="Yerba Baldo">
+                </div>
+                <div class="card-inf">
+                    <p class="precio">$10.500</p>
+                      <button class="add-to-cart" data-id="3" data-name="Yerba baldo" data-price="10500">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-titulo">
+                    <h1>Playadito</h1>
+                </div>
+                <div class="card-img">
+                    <img src="playadito.webp" alt="Yerba Playadito">
+                </div>
+                <div class="card-inf">
+                       <p class="precio">$5.000</p>
+                    <button class="add-to-cart" data-id="4" data-name="Yerba playadito" data-price="5000">Añadir al carrito</button>
+                </div>
+            </div>
+<div class="card">
+                <div class="card-titulo">
+                    <h1>Cbse</h1>
+                </div>
+                <div class="card-img">
+                    <img src="cbse.webp" alt="Yerba Canarias">
+                </div>
+                <div class="card-inf">
+                    <p class="precio">$2.000</p>
+                    <button class="add-to-cart" data-id="5" data-name="Yerba cbse" data-price="2000">Añadir al carrito</button>
+                </div>
+            </div>
+
+           
+        
+           
+            </div>
+            
+
+        </div>
+
+        <section class="presentacion">
+            <h2>Más que un mate, una tradición</h2>
+            <p>
+                En Yerba y Patria queremos que cada cebada
+                sea un momento especial. Gracias por apoyar
+                nuestro emprendimiento y elegirnos.
+            </p>
+        </section>
+
+<!-- Sidebar del carrito -->
+        <aside id="carrito" class="oculto">
+            <div class="carrito-header">
+                <h2>Tu Carrito</h2>
+                <button id="cerrar-carrito">✕</button>
+            </div>
+            <ul id="lista-carrito">
+                <!-- Los items se renderizan acá por JS -->
+            </ul>
+            <div class="carrito-footer">
+                <p>Total: $<span id="total-precio">0.00</span></p>
+                <button id="checkout">Finalizar Compra</button>
+            </div>
+        </aside>
+    </main>
+<script src="main.js"></script>
+    <footer>
+        <p> 2026 Yerba y Patria | Tienda matera</p>
+        <p>¡Gracias por elegirnos! 🧉</p>
+    </footer>
+
+</body>
+</html>
